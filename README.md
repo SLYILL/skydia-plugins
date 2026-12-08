@@ -1,11 +1,45 @@
-# Skydia Plugins
+# Skydia
 
-SkydiaをChatGPT（Work）とClaude（Cowork）で使うためのプラグインです。
+ChatGPTやClaudeでSkydiaを使うための配布場所です。最初に1回だけ、次の準備をします。
+
+対応するPCはWindows 11（Intel・AMD製CPUのPC）です。
+
+## 1. Skydia Connectorを入れる
+
+1. [ダウンロードのページ](https://github.com/SLYILL/skydia-plugins/releases)を開き、いちばん上の版の「Assets」から`SkydiaConnectorSetup-…-production.exe`を押してダウンロードします。
+2. ダウンロードしたファイルを開きます。「WindowsによってPCが保護されました」と出たら、「詳細情報」→「実行」を押します。
+3. 画面の案内どおりに進めます。最後の画面では「ログインして初期設定を始める」にチェックを入れたまま「完了」を押します。
+4. Chromeが開いたら、Skydiaにログインします。会社を選ぶ画面が出たら、自分の会社を選びます。
+5. 「Skydia Connectorを起動しました」と出たら完了です。
+
+## 2. ChatGPTにSkydiaを入れる
+
+前にzipファイルでSkydiaを入れている場合は、先にそれを外してください。
+
+1. ChatGPTを開き、左端の「プラグイン」を押します。
+2. 右上の「追加」→「マーケットプレイスを追加」を押します。
+3. 「ソース」に`SLYILL/skydia-plugins`と入力し、「マーケットプレイスを追加」を押します。ほかの欄は空のままにします。
+4. 「個人用」の「Skydia」を開き、「プラグインをインストール」を押します。
+5. ChatGPTを終了して、起動し直します。タスクトレイにアイコンが残っていたら、そこからも終了します。
+
+## 3. ClaudeにSkydiaを入れる（Claudeを使う場合だけ）
+
+1. Claudeを開き、左の「プラグイン」を押します。
+2. 右上の「追加」→「マーケットプレイスを追加」→「リポジトリから追加」を押します。
+3. 「URL」に`SLYILL/skydia-plugins`と入力し、「自動的に同期」をオンのまま「同期」を押します。
+4. 「追加したマーケットプレイスから」の「skydia」を開き、「追加」を押します。
+5. 「コネクタ」の「skydia」の「連携/連携させる」を押します。出てきた画面は何も変えずに「続ける」→「追加」を押します。
+6. ブラウザが開いたら「接続を続行」を押します。Skydiaのログイン画面が出たらログインし、「連携を許可」→「Claudeを開く」を押します。
+7. 「skydia」が「接続済み」になれば完了です。
 
 ## 使い方
 
-1. [Releases](https://github.com/SLYILL/skydia-plugins/releases)からSkydia Connectorのインストーラーを落として実行し、Skydiaにログインします。対応するのはWindows 11（Intel・AMD製CPUのPC）です。
-2. ChatGPTに、このリポジトリ（`SLYILL/skydia-plugins`）を登録して「Skydia」を入れます。
-3. Claude（Cowork）では、「Add marketplace」に`SLYILL/skydia-plugins`を入れて「Skydia」を入れます。
+ChatGPTで新しいWorkを開き、「@Skydia」を付けて業務名を伝え、業務に使うファイルを添付します。
 
-前にzipで入れたSkydiaプラグインがあれば、先に外してください。
+## うまくいかないとき
+
+| こんなとき | すること |
+|---|---|
+| Skydiaが出てこない | ChatGPTを終了して起動し直す（タスクトレイからも終了する） |
+| 「添付ファイルを確認できなかった」と出る | 同じ会話でファイルを添付し直す |
+| 始めるまでに時間がかかる | 初回は準備に数分かかります。最大20分待ちます |

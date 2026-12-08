@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "skydia": {
+      "type": "stdio",
+      "command": "skydiactl.cmd",
+      "args": [
+        "mcp"
+      ]
+    }
+  }
+}

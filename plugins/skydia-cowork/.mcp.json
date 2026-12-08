@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "skydia": {
+      "type": "http",
+      "url": "https://app.skydia.ai/mcp"
+    }
+  }
+}

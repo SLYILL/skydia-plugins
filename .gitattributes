@@ -1,0 +1,2 @@
+# Launchers are stored byte-for-byte: CRLF for Windows (.cmd), LF for macOS (sh).
+plugins/*/bin/* -text

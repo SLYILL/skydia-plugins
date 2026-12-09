@@ -9,7 +9,7 @@
       "name": "skydia",
       "source": "./plugins/skydia-cowork",
       "description": "会社ごとの最新業務設定を取得し、安全条件に従って業務を実行するSkydiaプラグイン",
-      "version": "0.7.8"
+      "version": "0.7.9"
     }
   ]
 }

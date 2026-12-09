@@ -1,6 +1,6 @@
 {
   "name": "skydia",
-  "version": "0.7.8+codex.20261203",
+  "version": "0.7.9+codex.20261209",
   "description": "会社ごとの最新業務設定を取得し、安全条件に従って業務を実行するSkydiaプラグイン",
   "author": {
     "name": "SLYILL",

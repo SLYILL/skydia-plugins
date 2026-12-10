@@ -1,7 +1,0 @@
-interface:
-  display_name: "Skydia 業務実行"
-  short_description: "Skydiaの最新会社設定を取得して、安全条件に従い業務を実行"
-  default_prompt: "$run-company-workflow を使い、Skydiaの最新設定に従って会社業務を安全に実行してください。"
-
-policy:
-  allow_implicit_invocation: false
